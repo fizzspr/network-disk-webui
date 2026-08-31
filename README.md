@@ -1,3 +1,5 @@
+
+
 # network-disk-webui
 
 ## 页面预览
@@ -14,6 +16,8 @@ npm install
 npm run serve
 ```
 
+The app currently uses mock data for `/netWorkDisk/list` and `/netWorkDisk/picturelist`.
+
 ### Compiles and minifies for production
 ```
 npm run build
@@ -26,5 +30,3 @@ npm run lint
 
 ### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
-
-
